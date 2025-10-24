@@ -151,10 +151,10 @@ function updateDegreeScale() {
   
     // Define initial yaw values for each image (adjust these as needed)
     var initialYaw = {
-      "image-360": 0, // GIVE THE YAW VALUE AS IT IS
-      "image-1": 0,  // GIVE THE YAW VALUE
-      "image-2": 0,  // GIVE THE YAW VALUE
-      "image-3": 0,// GIVE THE YAW VALUE
+      "image-360": -17, // GIVE THE YAW VALUE AS IT IS
+      "image-1": 13,  // GIVE THE YAW VALUE
+      "image-2": 13,  // GIVE THE YAW VALUE
+      "image-3": 13,// GIVE THE YAW VALUE
     //   "image-4": 0   
     //   "image-5": 0   
     };
@@ -212,3 +212,4 @@ viewer.on('viewchange', updateDegreeScale);
 viewer.on('mousedown', function() {
     setInterval(updateDegreeScale, 100);
 });
+
